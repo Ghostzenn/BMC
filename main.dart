@@ -7,20 +7,20 @@ void main() {
 
   do {
     print("--- STUDENT SYSTEM ---");
-    print("0. Search");
-    print("1. Add Student");
-    print("2. View");
-    print("3. Update");
-    print("4. Delete");
-    print("5. Compute Class Average");
-    print("6. Student with Highest and Lowest grade");
+    print("1. Search");
+    print("2. Add Student");
+    print("3. View");
+    print("4. Update");
+    print("5. Delete");
+    print("6. Compute Class Average");
+    print("7. Student with Highest and Lowest grade");
     print("8. Exit");
     stdout.write("Enter choice: ");
     
     String? input = stdin.readLineSync();
     choice = int.parse(input!);
 
-    if (choice == 0) {
+    if (choice == 1) {
 
 
       stdout.write("Enter name to search: ");
@@ -37,7 +37,7 @@ void main() {
         print("Student not found.");
       }
 
-    } else if (choice == 1) {
+    } else if (choice == 2) {
 
 
       stdout.write("Enter Name: ");
@@ -59,7 +59,7 @@ void main() {
       students.add(newStudent);
       print("Student added!");
 
-    } else if (choice == 2) {
+    } else if (choice == 3) {
 
 
       if (students.isEmpty) {
@@ -71,7 +71,7 @@ void main() {
         }
       }
 
-    } else if (choice == 3) {
+    } else if (choice == 4) {
 
 
       stdout.write("Enter index number to update: ");
@@ -92,7 +92,7 @@ void main() {
         print("Invalid");
       }
 
-    } else if (choice == 4) {
+    } else if (choice == 5) {
 
 
       stdout.write("Enter index number to delete: ");
@@ -105,7 +105,7 @@ void main() {
         print("Invalid");
       }
 
-    } else if (choice == 5) {
+    } else if (choice == 6) {
 
 
       if (students.isEmpty) {
@@ -119,7 +119,7 @@ void main() {
         print("Class Average: $average");
       }
 
-    } else if (choice == 6) {
+    } else if (choice == 7) {
 
 
       if (students.isEmpty) {
